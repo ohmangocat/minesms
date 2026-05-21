@@ -1,0 +1,38 @@
+{
+    "name": "xjlldw/minesms",
+    "version": "1.0.0",
+    "type": "mixed",
+    "description": "多厂商云短信插件，支持阿里云、腾讯云、七牛云、华为云的模板发送、记录查询与配置中心接入",
+    "author": [
+        {
+            "name": "xjlldw"
+        }
+    ],
+    "keywords": [
+        "mineadmin",
+        "plugin",
+        "sms",
+        "aliyun",
+        "tencent",
+        "qiniu",
+        "huawei"
+    ],
+    "homepage": "https://github.com/ohmangocat/minesms",
+    "license": "MIT",
+    "require": [
+        "xjlldw/setting-center"
+    ],
+    "composer": {
+        "require": {},
+        "psr-4": {
+            "Plugin\\Xjlldw\\Minesms\\": "src"
+        },
+        "installScript": "Plugin\\Xjlldw\\Minesms\\InstallScript",
+        "uninstallScript": "Plugin\\Xjlldw\\Minesms\\UninstallScript",
+        "config": "Plugin\\Xjlldw\\Minesms\\ConfigProvider"
+    },
+    "package": {
+        "dependencies": {}
+    },
+    "homePage": "https://github.com/ohmangocat/minesms"
+}
